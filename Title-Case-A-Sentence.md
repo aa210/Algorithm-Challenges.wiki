@@ -20,8 +20,8 @@
     titleCase("I'm a little tea pot");
     
 ##Explanation:
-<p> I converted the string to all lower case.
-<p> I create a new empty array.
-<p>I converted the string to the empty array, separating each word. 
-<p>I iterate through each word in the array and convert it's first character to Upper case using array[i].charAt(0).toUpperCase(). I append the rest of the word using + array[i].substring(1)
-<p> array.join converts the array back to string.
+<p>1. I converted the string to all lower case.
+<p>2. I create a new empty array.
+<p>3.I converted the string to the empty array, separating each word. 
+<p>4.I iterate through each word in the array and convert it's first character to Upper case using <b>array[i].charAt(0).toUpperCase()</b>. I append the rest of the word using <b>+ array[i].substring(1)</b>
+<p>5. <b>array.join</b> converts the array back to string.
