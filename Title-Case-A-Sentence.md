@@ -23,5 +23,5 @@
 <p> I converted the string to all lower case.
 <p> I create a new empty array.
 <p>I converted the string to the empty array, separating each word. 
-<p>I iterate through each word in the array and convert it's first character to Upper case using <br> array[i].charAt(0).toUpperCase(). I append the rest of the word using + array[i].substring(1)
+<p>I iterate through each word in the array and convert it's first character to Upper case using array[i].charAt(0).toUpperCase(). I append the rest of the word using + array[i].substring(1)
 <p> array.join converts the array back to string.
