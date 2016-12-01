@@ -1,6 +1,6 @@
 Selected Algorithm Problems
 
-Title Case a Sentence 
-Find Longest Word in a String
-Return Largest Numbers in Arrays
-Where Do I Belong
+<p>Title Case a Sentence 
+<p>Find Longest Word in a String
+<p>Return Largest Numbers in Arrays
+<p>Where Do I Belong
