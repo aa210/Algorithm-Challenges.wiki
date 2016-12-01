@@ -10,7 +10,7 @@
       var array2 = [];
   
       for(i=0;i<array.length;i++) {
-        array[i] = array[i].charAt(0).toUpperCase() + array[i].substring(1); // reassigns each array item(word) to its first character UpperCased and appends the rest of the word back on, from the second character onward.
+        array[i] = array[i].charAt(0).toUpperCase() + array[i].substring(1); /* reassigns each array item(word) to its first character UpperCased and appends the rest of the word back on, from the second character onward.*/
      }
   
         return array.join(" "); // converts array back to string
