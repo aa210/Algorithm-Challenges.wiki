@@ -1,17 +1,16 @@
-#Instructions:
+##Instructions:
 <p>Return the provided string with the first letter of each word capitalized. Make sure the rest of the word is in lower case.
 <p>For example, "I'm a little tea pot" should return "I'm A Little Tea Pot".
 
-#Solution:
+##Solution:
     function titleCase(str) {
-      var array = []; // ["I'm","a","little","tea","pot"] 
+      var array = [];  
       var stringg = str.toLowerCase(); // converts string to all lower
       array = stringg.split(" "); // splits words into array
-      var array2 = [];
+   
   
       for(i=0;i<array.length;i++) {
-        array[i] = array[i].charAt(0).toUpperCase() + array[i].substring(1); /* reassigns each array item(word) to its
-      first character UpperCased and appends the rest of the word back on, from the second character onward.*/
+        array[i] = array[i].charAt(0).toUpperCase() + array[i].substring(1); 
      }
   
         return array.join(" "); // converts array back to string
@@ -20,3 +19,9 @@
 
     titleCase("I'm a little tea pot");
     
+##Explanation:
+<p> I converted the string to all lower case.
+<p> I create a new empty array.
+<p>I converted the string to the empty array, separating each word. 
+<p>I iterate through each word in the array and convert it's first character to Upper case using <br> array[i].charAt(0).toUpperCase(). I append the rest of the word using + array[i].substring(1)
+<p> array.join converts the array back to string.
