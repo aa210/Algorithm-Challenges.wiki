@@ -16,7 +16,7 @@
     findLongestWord("The quick brown fox jumped over the lazy dog");
     
 ##Explanation:
-<p>2. I create a new empty array.
-<p>3.I converted the string to the empty array, separating each word. 
-<p>4.I sort the array items from largest to smallest using <b> array.sort()</b>
-<p>5. Return the length of the first item using <b>longest[0].length</b>
+<p>1.Create a new empty array.
+<p>2.Converted the string to the empty array, separating each word. 
+<p>3.Sort the array items from largest to smallest using <b> array.sort()</b>
+<p>4.Return the length of the first item using <b>longest[0].length</b>
