@@ -3,5 +3,5 @@
 <br>1. [Title Case A Sentence(Basic)](https://github.com/aa210/FCC/wiki/Title-Case-A-Sentence)
 <br>2. [Find The Longest Word In A String(Basic)](https://github.com/aa210/FCC/wiki/Find-The-Longest-Word-In-A-String)
 <br>3. [Return Largest Numbers in Array (Basic)](https://github.com/aa210/FCC/wiki/Return-Largest-Numbers-In-Array)
-<br>4. [Where Do I Belong?(Basic)](https://github.com/aa210/Algorithm-Challenges/wiki/Where-Do-I-Belong?)
+<br>4. [Where Do I Belong?(Basic)](https://github.com/aa210/Algorithm-Challenges/wiki/Where-Do-I-Belong%3F)
 <br>5. [Diff Two Arrays (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/Diff-Two-Arrays)
