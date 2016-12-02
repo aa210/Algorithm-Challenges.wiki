@@ -6,3 +6,4 @@
 <br>4. [Where Do I Belong?(Basic)](https://github.com/aa210/Algorithm-Challenges/wiki/Where-Do-I-Belong%3F)
 <br>5. [Diff Two Arrays (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/Diff-Two-Arrays)
 <br>6. [Search and Replace (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/Search-and-Replace)
+<br>7. [DNA Pairing (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/DNA-Pairing-(Intermediate))
