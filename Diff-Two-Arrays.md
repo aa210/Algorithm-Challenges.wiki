@@ -8,16 +8,16 @@
        var newArr = [];
        for(var i = 0; i < arr1.length; i++) {
         for(var j = 0; j < arr2.length; j++) {
-          if (arr1[i] == arr2[j]) { //if something in arr1 equals something in arr2...
-             arr1[i] = false; // reassign values in both to falsy value...
-            arr2[j] = false; // 
+          if (arr1[i] == arr2[j]) { 
+             arr1[i] = false; 
+            arr2[j] = false;
           }
         }
       }    
    
-      newArr = arr1.concat(arr2); // join both arrays together
+      newArr = arr1.concat(arr2); 
   
-      return newArr.filter(Boolean); // remove falsy values from newly joined array
+      return newArr.filter(Boolean); 
     }
 
     diffArray([1, 2, 3, 5], [1, 2, 3, 4, 5]);
