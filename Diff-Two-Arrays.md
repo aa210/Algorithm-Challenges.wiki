@@ -23,4 +23,10 @@
     diffArray([1, 2, 3, 5], [1, 2, 3, 4, 5]);
     
 ##Explanation:
-<br>1.
+<br> 1. Create a new array, newArr.
+<br> 2. Simultaneously iterate through arr1 and arr2 using two for loops in a row.
+<br> 3. Use if statement to check if anything in arr1 equal arr2.
+<br> 4. For each value in arr1 that equals anything in arr2, assign both of those values as false.
+<br> 5. After the iteration is complete, join both arr1 and arr2 together as one array using .concat(). Assign newArr is 
+<br> 6. Filter out all the falsy values using newArr.filter(Boolean).
+<br> 7. Return newArr.
