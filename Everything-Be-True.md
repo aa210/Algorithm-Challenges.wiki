@@ -11,13 +11,12 @@
       var falseArray = [];
       var trueArray= [];
   
-      for(i=0; i<collection.length; i++) {// iterate thru each object
-        if(collection[i][pre]) { //if current object's "pre" is true
-          collection[i] = true; // mark object true
-      } else collection[i] = false; // else, assign it completely false
+      for(i=0; i<collection.length; i++) {
+        if(collection[i][pre]) { 
+          collection[i] = true; 
+      } else collection[i] = false; 
       }
   
-      // now collection = an array boolean true and false values
 
     for(j=0;j<collection.length; j++) { // iterate through collecion
       if(collection[j] === false) { //if current item = false;
@@ -32,4 +31,11 @@
 
 
 ##Explanation:
-
+<p>1. Create an empty "falseArray" and an empty "trueArray"
+<p>2. Create a for loop to iterate through each item of the function's first argument, collection.
+<p>3. If current object's "pre" (the second argument of the outer function) is true, reassign the entire object to true using <b> collection[i] = true;</b>.
+<p>4. Else, If the current object's pre is false, reassign the entire object to false using <b> collection[i] = false;</b>.
+<p>5. Now the whole collection should be replaced with an array of true and false values.
+<p>6. Create a new for loop to iterate through the updated collection.
+<p>7. If the current item is false, falsify "pre" and break to the return, which will return the value of pre, false.
+<p>8. Else, assign pre as true and return the value of pre, true.
