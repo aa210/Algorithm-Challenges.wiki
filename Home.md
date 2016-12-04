@@ -9,3 +9,4 @@
 <br>7. [DNA Pairing (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/DNA-Pairing-(Intermediate))
 <br>8. [Convert HTML Entities (Intermediate) ](https://github.com/aa210/Algorithm-Challenges/wiki/Convert-HML-Entities)
 <br>9. [Finders Keepers (Intermediate) ](https://github.com/aa210/Algorithm-Challenges/wiki/Finders-Keepers)
+<br>10. [Everything Be True (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/Everything-Be-True) 
