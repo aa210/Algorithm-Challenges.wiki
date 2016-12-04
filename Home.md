@@ -8,3 +8,4 @@
 <br>6. [Search and Replace (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/Search-and-Replace)
 <br>7. [DNA Pairing (Intermediate)](https://github.com/aa210/Algorithm-Challenges/wiki/DNA-Pairing-(Intermediate))
 <br>8. [Convert HTML Entities (Intermediate) ](https://github.com/aa210/Algorithm-Challenges/wiki/Convert-HML-Entities)
+<br>9. [Finders Keepers](https://github.com/aa210/Algorithm-Challenges/wiki/Finders-Keepers)
