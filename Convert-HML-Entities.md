@@ -41,7 +41,7 @@
 ##Explanation:
 <p> 1. Create an array of html codes by using <b> var = html[]</b>. Type the html codes into the array.
 <p> 2. Create an array of symbols by using <b> var = symbols[]</b>. Type the symbols into the array.
-<p> 3. The index # of each item in the "html" array should equal the index# of the corresponding item in the "symbols" array according to the HTML entities chart found [here](https://dev.w3.org/html5/html-author/charref). Therefore, <b>html[0] = "&amp;" </b> and <b>symbols[0] = "&";
+<p> 3. The index # of each item in the "html" array should equal the index# of the corresponding item in the "symbols" array according to the HTML entities chart found [here](https://dev.w3.org/html5/html-author/charref). Therefore, <b>html[0] = "/&amp;/" </b> and <b>symbols[0] = "&";
 <p> 4. Split the function's argument, str, into an array called <b>word</b>. Now each letter of str is an item inside this new array.
 <p> 5. Create a for loop to iterate through the array, word.
 <p>6. Create a switch inside the for loop that will examine every item in the array, word.
